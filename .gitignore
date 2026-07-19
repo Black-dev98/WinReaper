@@ -1,0 +1,21 @@
+# Logs mensuels generes automatiquement
+logs/
+
+# Configuration locale (theme choisi par l'utilisateur)
+config.txt
+
+# Rapports HTML generes sur le Bureau
+Rapport-PC-*.html
+
+# Fichiers Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+~$*
+
+# Fichier de test
+TEST.ps1
